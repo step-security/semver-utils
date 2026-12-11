@@ -9,3 +9,11 @@ reason = "glob (10.x and 13.x) pulled in by jest and test-exclude dev deps, not 
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 reason = "minimatch (9.x and 10.x) pulled in by glob@10, @typescript-eslint and eslint dev deps, not bundled in dist. Fix requires minimatch@11 which upstream packages have not adopted yet."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob (10.x and 13.x) pulled in by jest and test-exclude dev deps, not bundled in dist. Fix requires glob@14 which jest@30 has not adopted yet."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch pulled in by glob, @typescript-eslint and eslint dev deps, not bundled in dist. Fix requires minimatch@11 which upstream packages have not adopted yet."
